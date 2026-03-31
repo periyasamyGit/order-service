@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: order-service
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: false
+  profiles:
+    active:
+    - local
+
+custom:
+  api:
+    version: v1
+
+logging:
+  level:
+    root: INFO
+
+server:
+  error:
+    include-message: always
